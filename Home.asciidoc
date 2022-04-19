@@ -2,10 +2,6 @@ Welcome to the talle01-SaskyaMendoza wiki!
 
 ## **Taller 1:** _**Pilares fundamentales de Programación Orientada a Objetos.**_
 
-----
-
-----
-
-
-Hola
 ***
+![Pilares fundamentales](https://user-images.githubusercontent.com/92772949/163904638-62e9135c-5baa-4a42-bbab-19839dabefc0.jpg)
+
